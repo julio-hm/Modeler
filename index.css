@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background-color: #e0e5ec;
+  --text-color: #5a6470;
+  --text-color-secondary: #8c9aaf;
+  --accent-color: #f0ad4e; /* Naranja del logo */
+  --accent-color-hover: #e6952a;
+  --grey-color: #8d8d8d; /* Gris del logo */
+
+  --neumorphic-shadow: 9px 9px 16px rgb(163,177,198,0.6), -9px -9px 16px rgba(255,255,255, 0.5);
+  --neumorphic-shadow-inset: inset 9px 9px 16px rgb(163,177,198,0.6), inset -9px -9px 16px rgba(255,255,255, 0.5);
+
+  --font-family: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--background-color);
+  color: var(--text-color);
+  overscroll-behavior: none;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Clases de utilidad Neumórficas */
+.bg-neumorphic-bg {
+  background-color: var(--background-color);
+}
+
+.shadow-neumorphic {
+  box-shadow: var(--neumorphic-shadow);
+}
+
+.shadow-neumorphic-inset {
+  box-shadow: var(--neumorphic-shadow-inset);
+}

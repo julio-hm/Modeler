@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logoBADI.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bädi AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              'neumorphic-bg': '#e0e5ec',
+              'neumorphic-text': '#4b5563',      /* Gris medio-oscuro para texto principal */
+              'neumorphic-text-secondary': '#6b7280', /* Gris más claro para texto secundario */
+              'neumorphic-accent': '#f0ad4e',      /* Naranja del logo para acentos */
+              'chart-bar': '#6b7280',           /* Mismo gris que el texto secundario para la gráfica */
+            },
+            boxShadow: {
+              'neumorphic': '7px 7px 14px #a3b1c6, -7px -7px 14px #ffffff', /* Sombras un poco más suaves */
+              'neumorphic-inset': 'inset 7px 7px 14px #a3b1c6, inset -7px -7px 14px #ffffff',
+            }
+          }
+        }
+      }
+    </script>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^18.2.0",
+    "react-dom/": "https://esm.sh/react-dom@^18.2.0/",
+    "react/": "https://esm.sh/react@^18.2.0/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.15.0",
+    "recharts": "https://esm.sh/recharts@^3.1.2",
+    "three": "https://esm.sh/three@0.166.1",
+    "@react-three/fiber": "https://esm.sh/@react-three/fiber@8.16.8",
+    "@react-three/drei": "https://esm.sh/@react-three/drei@9.108.3"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
